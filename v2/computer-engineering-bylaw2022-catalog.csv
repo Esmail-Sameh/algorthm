@@ -1,0 +1,60 @@
+code,title,credits,prerequisites,slot,passed,semester
+BAS011,Mathematics (1),3,,,no,1
+BAS021,Physics (1),3,,,no,1
+BAS031,Mechanics (1),3,,,no,1
+BAS041,Chemistry,3,,,no,1
+BAS061,Engineering Drawing and Projection,4,,,no,1
+HUMUE1,University Elective (1),2,,,no,1
+BAS012,Mathematics (2),3,BAS011,,no,2
+BAS022,Physics (2),3,BAS021,,no,2
+BAS032,Mechanics (2),3,,,no,2
+BAS033,Engineering Production,3,,,no,2
+BAS023,Computer Programming (1),2,,,no,2
+HUM012,English Language,2,,,no,2
+HUMX25,Engineering History & Intro to Eng Sciences,2,,,no,2
+BAS114,Differential Equations,3,BAS012,,no,3
+ELC141,Electrical Circuits,3,BAS022,,no,3
+ELC164,Linear Algebra,3,,,no,3
+ELC151,Logic Design,3,,,no,3
+ELC161,Computer Programming (2),3,BAS023,,no,3
+HUMUE2,University Elective (2),2,,,no,3
+BAS115,Complex Functions,3,BAS114,,no,4
+ELC124,Basic Electronics,3,,,no,4
+HUM111,Human Rights,1,,,no,4
+ELC152,Computer Organization & Architecture,3,ELC151,,no,4
+ELC162,Data Structures and Algorithms,3,ELC161,,no,4
+HUMUE3,University Elective (3),2,,,no,4
+ELC215,Signal Analysis & Systems,3,BAS115,,no,5
+BASX51,Statistics,2,,,no,5
+HUMX14,Scientific thinking skills and writing technical reports,1,,,no,5
+ELC252,Microprocessors & Microcontrollers,3,ELC152,,no,5
+ELC261,Algorithms Analysis and Design,3,ELC161,,no,5
+ELC265,Database Systems,3,ELC161,,no,5
+ELC280,Control Systems,3,ELC215,,no,6
+BAS116,Numerical Techniques,3,BAS114,,no,6
+ELC263,Operating Systems,3,ELC152,,no,6
+BASX61,Engineering Economics,2,,,no,6
+ELC262,Theory of Computing,3,ELC261,,no,6
+HUMUE4,University Elective (4),2,,,no,6
+ELC314,Data Communication and Networks,3,,,no,7
+ELC316,Digital Signal Processing,3,ELC215,,no,7
+ELC351,Parallel and Distributed Systems,3,ELC152,,no,7
+ELC361,Embedded Systems,3,ELC252,,no,7
+ELC371,Artificial Intelligence,3,ELC262,,no,7
+ELC364,Software Engineering,3,ELC161,,no,7
+SPEC1,Specialization Elective (1),3,,,no,8
+ELC363,Image Processing,3,ELC316,,no,8
+ELC343,Electrical Machine and Drives,3,ELC141,,no,8
+ELC352,Real-time Systems,3,ELC361,,no,8
+ELC376,Introduction to Data Science and Machine Learning,3,ELC371,,no,8
+HUMUE5,University Elective (5),2,,,no,8
+ELC493,Project (I),3,,,no,9
+ELC461,Computer Networks,3,ELC314,,no,9
+ELC462,Compiler,3,ELC152,,no,9
+SPEC2,Specialization Elective (2),3,,,no,9
+SPEC3,Specialization Elective (3),3,,,no,9
+ELC494,Project (II),3,ELC493,,no,10
+ELC4NS,Network Security,3,ELC461,,no,10
+SPEC4,Specialization Elective (4),3,,,no,10
+HUMX71,Legislation and professional ethics,3,,,no,10
+ELC450,Engineering Quality,3,,,no,10
